@@ -1,0 +1,1 @@
+var e=e=>`₹${Math.round(e).toLocaleString(`en-IN`)}`;function t(e,t,n){if(e<=0)return 0;let r=t/1200;if(r===0)return Math.round(e/n);let i=(1+r)**n;return Math.round(e*r*i/(i-1))}export{e as n,t};
